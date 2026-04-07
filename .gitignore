@@ -17,3 +17,8 @@ env/
 .vscode/
 .idea/
 .DS_Store
+
+# Local depth capture outputs
+depth_collect/
+depth_collect (copy)/
+depth_collect (another copy)/
